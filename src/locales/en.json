@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "home": "Home",
+    "whyItaly": "Why Italy?",
+    "whyUs": "Why Us?",
+    "pricing": "Pricing",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "badge": "Your path to prestigious Italian universities",
+    "title1": "Study in",
+    "title2": "ITALY",
+    "subtitle": "Prestigious education, scholarships up to €8,000 and travel across Europe",
+    "benefit1": "Top universities",
+    "benefit2": "Up to €8,000 scholarship",
+    "benefit3": "Programs in English",
+    "benefit4": "Travel across Europe",
+    "ctaPrimary": "Start application",
+    "ctaSecondary": "Free consultation"
+  },
+  "whyItaly": {
+    "title": "Why Italy?",
+    "reason1Title": "Top European universities",
+    "reason1Desc": "La Sapienza, Bologna, Politecnico di Milano — universities with world recognition and rich history.",
+    "reason2Title": "Scholarships up to €8,000",
+    "reason2Desc": "Regional scholarships cover tuition and accommodation, making education accessible to everyone.",
+    "reason3Title": "Programs in English",
+    "reason3Desc": "Study in English without needing to know Italian at the initial stage.",
+    "reason4Title": "Erasmus+ exchanges",
+    "reason4Desc": "International exchange programs and opportunity to study in other European countries.",
+    "reason5Title": "Freedom to travel",
+    "reason5Desc": "Travel throughout Europe without visa restrictions with Italian student residence permit.",
+    "reason6Title": "Culture and art",
+    "reason6Desc": "Life in a country with thousand-year history, art, sunshine and Mediterranean culture.",
+    "ctaLearnMore": "Learn more →"
+  },
+  "whyUs": {
+    "title": "Why us?",
+    "subtitle": "La Sapienza graduates from Rome with real experience of admission, scholarships and life in Italy",
+    "experience1Title": "Personal experience",
+    "experience1Desc": "Went through the entire admission process, scholarship and studying in Italy",
+    "experience2Title": "Proven results",
+    "experience2Desc": "Dozens of successful admissions and students already studying in Italy",
+    "experience3Title": "Full support",
+    "experience3Desc": "Individual approach from program selection to arrival in Italy",
+    "stat1": "Successful visa approval",
+    "stat2": "Students admitted",
+    "stat3": "Partner universities",
+    "approachTitle": "Our approach",
+    "approach1Title": "Individual approach",
+    "approach1Desc": "We consider your goals, specialty and opportunities when choosing a university",
+    "approach2Title": "Clear strategy",
+    "approach2Desc": "Step-by-step action plan with clear deadlines and stages",
+    "approach3Title": "Honesty and transparency",
+    "approach3Desc": "No empty promises — only real results and professionalism",
+    "approach4Title": "Full support",
+    "approach4Desc": "We accompany you at every stage — from application to visa approval"
+  },
+  "howItWorks": {
+    "title": "How it works?"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose the right package for your admission to Italian universities",
+    "standard": {
+      "badge": "STANDARD",
+      "price": "$300",
+      "desc": "Basic package",
+      "feature1": "University selection by profile",
+      "feature2": "Application to up to 3 universities",
+      "feature3": "CV and motivation letter samples",
+      "feature4": "All documents review",
+      "cta": "Choose plan"
+    },
+    "premium": {
+      "badge": "PREMIUM",
+      "popular": "POPULAR",
+      "price": "$900",
+      "desc": "Full package",
+      "feature1": "Suitable university selection",
+      "feature2": "Application to up to 5 universities",
+      "feature3": "Scholarship application up to €8,000",
+      "feature4": "Visa processing assistance",
+      "feature5": "CV and motivation letter samples",
+      "feature6": "Full documents review",
+      "payment": "Payment in 2 stages: $450 + $450 after admission",
+      "cta": "Start now →"
+    },
+    "foundation": {
+      "badge": "FOUNDATION",
+      "price": "$700",
+      "desc": "Preparatory course",
+      "feature1": "University selection",
+      "feature2": "Application to up to 4 universities",
+      "feature3": "Full visa support",
+      "feature4": "CV and letter samples",
+      "feature5": "Documents review",
+      "payment": "$350 + $350 after letter",
+      "cta": "Choose plan"
+    },
+    "note": "Application fee is not included in the price and is paid separately"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions"
+  },
+  "footer": {
+    "cta": "Have questions?",
+    "ctaDesc": "Every case is individual — and I will help with your specific situation.",
+    "ctaButton": "Sign up for a personal consultation (30-40 minutes).",
+    "ctaPrice": "Cost: 300,000 UZS",
+    "ctaInfo": "After payment, you will receive a link to contact me personally and can ask all questions directly.",
+    "ctaAction": "Take the first step to studying in Italy today!"
+  }
+}

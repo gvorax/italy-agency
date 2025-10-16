@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 0 0% 15%;
+
+        --card: 0 0% 100%;
+        --card-foreground: 0 0% 15%;
+
+        --popover: 0 0% 100%;
+        --popover-foreground: 0 0% 15%;
+
+        /* Italian Green */
+        --primary: 142 76% 36%;
+        --primary-foreground: 0 0% 100%;
+
+        /* Warm Italian Cream */
+        --secondary: 40 35% 94%;
+        --secondary-foreground: 0 0% 15%;
+
+        --muted: 40 20% 90%;
+        --muted-foreground: 0 0% 40%;
+
+        /* Italian Red accent */
+        --accent: 4 90% 58%;
+        --accent-foreground: 0 0% 100%;
+
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 100%;
+
+        --border: 40 15% 85%;
+        --input: 40 15% 85%;
+        --ring: 142 76% 36%;
+        --radius: 0.75rem;
+    }
+
+    .dark {
+        /* Rich dark green-tinted background */
+        --background: 160 30% 8%;
+        --foreground: 40 25% 95%;
+
+        --card: 160 25% 10%;
+        --card-foreground: 40 25% 95%;
+
+        --popover: 160 25% 10%;
+        --popover-foreground: 40 25% 95%;
+
+        /* Italian Green - brighter for dark mode */
+        --primary: 142 70% 45%;
+        --primary-foreground: 160 30% 8%;
+
+        /* Dark warm secondary */
+        --secondary: 160 20% 15%;
+        --secondary-foreground: 40 25% 95%;
+
+        --muted: 160 20% 15%;
+        --muted-foreground: 40 15% 65%;
+
+        /* Italian Red accent - adjusted for dark */
+        --accent: 4 85% 55%;
+        --accent-foreground: 40 25% 95%;
+
+        --destructive: 0 62.8% 50%;
+        --destructive-foreground: 40 25% 95%;
+
+        --border: 160 20% 18%;
+        --input: 160 20% 18%;
+        --ring: 142 70% 45%;
+    }
+}
+
+@layer base {
+    html {
+        font-family: "Montserrat", system-ui, sans-serif;
+        scroll-behavior: smooth;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body, html {
+        @apply bg-background text-foreground;
+        position: relative;
+        overflow-x: hidden;
+    }
+
+    body {
+        font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+    }
+
+    p {
+        font-family: 'Montserrat', sans-serif;
+        line-height: 1.7;
+    }
+
+    /* Italian Flag Gradient Background */
+    body::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(135deg,
+            hsl(142 76% 36% / 0.03) 0%,
+            transparent 25%,
+            transparent 50%,
+            hsl(4 90% 58% / 0.03) 100%
+        );
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    /* Subtle Italian Pattern Overlay */
+    body::after {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image:
+            repeating-linear-gradient(45deg, transparent, transparent 35px,
+            hsl(142 76% 36% / 0.01) 35px, hsl(142 76% 36% / 0.01) 70px),
+            repeating-linear-gradient(-45deg, transparent, transparent 35px,
+            hsl(4 90% 58% / 0.01) 35px, hsl(4 90% 58% / 0.01) 70px);
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    #app {
+        position: relative;
+        z-index: 1;
+    }
+}
+
+@layer utilities {
+    .italian-gradient {
+        background: linear-gradient(90deg,
+            hsl(142 76% 36%) 0%,
+            hsl(0 0% 100%) 33.33%,
+            hsl(0 0% 100%) 66.66%,
+            hsl(4 90% 58%) 100%
+        );
+    }
+
+    .italian-gradient-vertical {
+        background: linear-gradient(180deg,
+            hsl(142 76% 36%) 0%,
+            hsl(0 0% 100%) 50%,
+            hsl(4 90% 58%) 100%
+        );
+    }
+
+    .text-gradient-italian {
+        background: linear-gradient(135deg,
+            hsl(142 76% 36%),
+            hsl(4 90% 58%)
+        );
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .shadow-italian {
+        box-shadow:
+            0 4px 20px hsl(142 76% 36% / 0.15),
+            0 2px 8px hsl(4 90% 58% / 0.1);
+    }
+
+    .hover-lift {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .hover-lift:hover {
+        transform: translateY(-8px);
+        box-shadow:
+            0 12px 40px hsl(142 76% 36% / 0.2),
+            0 6px 16px hsl(4 90% 58% / 0.15);
+    }
+
+    /* Smooth animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes slideInFromLeft {
+        from {
+            opacity: 0;
+            transform: translateX(-50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    @keyframes slideInFromRight {
+        from {
+            opacity: 0;
+            transform: translateX(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    @keyframes scaleIn {
+        from {
+            opacity: 0;
+            transform: scale(0.9);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    .animate-fade-in {
+        animation: fadeIn 0.6s ease-out forwards;
+    }
+
+    .animate-slide-in-left {
+        animation: slideInFromLeft 0.6s ease-out forwards;
+    }
+
+    .animate-slide-in-right {
+        animation: slideInFromRight 0.6s ease-out forwards;
+    }
+
+    .animate-scale-in {
+        animation: scaleIn 0.6s ease-out forwards;
+    }
+
+    /* Smooth scrolling with offset for fixed navbar */
+    html {
+        scroll-padding-top: 100px;
+    }
+}

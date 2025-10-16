@@ -1,0 +1,114 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "whyItaly": "Nega Italiya?",
+    "whyUs": "Nega biz?",
+    "pricing": "Tariflar",
+    "faq": "Savollar"
+  },
+  "hero": {
+    "badge": "Italiya prestijli universitetlariga yo'lingiz",
+    "title1": "O'qing",
+    "title2": "ITALIYADA",
+    "subtitle": "Prestijli ta'lim, 8,000€ gacha stipendiya va Yevropa bo'ylab sayohatlar",
+    "benefit1": "Top universitetlar",
+    "benefit2": "8,000€ gacha stipendiya",
+    "benefit3": "Ingliz tilida dasturlar",
+    "benefit4": "Yevropa bo'ylab sayohatlar",
+    "ctaPrimary": "Topshirishni boshlash",
+    "ctaSecondary": "Bepul konsultatsiya"
+  },
+  "whyItaly": {
+    "title": "Nega Italiya?",
+    "reason1Title": "Yevropaning top universitetlari",
+    "reason1Desc": "La Sapienza, Bologna, Politecnico di Milano — jahon miqyosida tan olingan va boy tarixga ega universitetlar.",
+    "reason2Title": "8,000€ gacha stipendiya",
+    "reason2Desc": "Mintaqaviy stipendiyalar ta'lim va yashashni qoplaydi, ta'limni hamma uchun qulay qiladi.",
+    "reason3Title": "Ingliz tilida dasturlar",
+    "reason3Desc": "Boshlang'ich bosqichda italyan tilini bilmasdan ingliz tilida ta'lim olish.",
+    "reason4Title": "Erasmus+ almashinuvlari",
+    "reason4Desc": "Xalqaro almashinuv dasturlari va Yevropaning boshqa mamlakatlarida o'qish imkoniyati.",
+    "reason5Title": "Sayohat erkinligi",
+    "reason5Desc": "Italyan talaba yashash ruxsatnomasi bilan viza cheklovlarisiz butun Yevropa bo'ylab sayohatlar.",
+    "reason6Title": "Madaniyat va san'at",
+    "reason6Desc": "Ming yillik tarix, san'at, quyosh va O'rta er dengizi madaniyati bilan mamlakatda yashash.",
+    "ctaLearnMore": "Batafsil →"
+  },
+  "whyUs": {
+    "title": "Nega biz?",
+    "subtitle": "Rimdagi La Sapienza bitiruvchilari, Italiyada qabul, stipendiya olish va hayot kechirish tajribasiga ega",
+    "experience1Title": "Shaxsiy tajriba",
+    "experience1Desc": "Barcha qabul jarayoni, stipendiya olish va Italiyada o'qishdan o'tdik",
+    "experience2Title": "Isbotlangan natijalar",
+    "experience2Desc": "O'nlab muvaffaqiyatli qabullar va allaqachon Italiyada o'qiyotgan talabalar",
+    "experience3Title": "To'liq hamrohlik",
+    "experience3Desc": "Dasturni tanlashdan Italiyaga kelishgacha individual yondashuv",
+    "stat1": "Muvaffaqiyatli viza olish",
+    "stat2": "Talabalar qabul qilindi",
+    "stat3": "Hamkor universitetlar",
+    "approachTitle": "Bizning yondashuvimiz",
+    "approach1Title": "Individual yondashuv",
+    "approach1Desc": "Universitet tanlashda maqsadlaringiz, mutaxassisligingiz va imkoniyatlaringizni hisobga olamiz",
+    "approach2Title": "Aniq strategiya",
+    "approach2Desc": "Aniq muddatlar va bosqichlar bilan bosqichma-bosqich harakat rejasi",
+    "approach3Title": "Halollik va shaffoflik",
+    "approach3Desc": "Hech qanday bo'sh va'dalar yo'q — faqat haqiqiy natijalar va professionallik",
+    "approach4Title": "To'liq qo'llab-quvvatlash",
+    "approach4Desc": "Arizadan viza olishgacha har bir bosqichda hamrohlik qilamiz"
+  },
+  "howItWorks": {
+    "title": "Bu qanday ishlaydi?"
+  },
+  "pricing": {
+    "title": "Tariflar",
+    "subtitle": "Italiya universitetlariga topshirish uchun qulay paketni tanlang",
+    "standard": {
+      "badge": "STANDARD",
+      "price": "$300",
+      "desc": "Asosiy paket",
+      "feature1": "Profilingizga mos universitet tanlash",
+      "feature2": "3 tagacha universitetga hujjat topshirish",
+      "feature3": "CV va motivatsiya xati namunalari",
+      "feature4": "Barcha hujjatlarni tekshirish",
+      "cta": "Rejani tanlash"
+    },
+    "premium": {
+      "badge": "PREMIUM",
+      "popular": "MASHHUR",
+      "price": "$900",
+      "desc": "To'liq paket",
+      "feature1": "Mos universitet tanlash",
+      "feature2": "5 tagacha universitetga hujjat topshirish",
+      "feature3": "8,000€ gacha stipendiyaga ariza",
+      "feature4": "Viza rasmiylashtirish yordami",
+      "feature5": "CV va motivatsiya xati namunalari",
+      "feature6": "Hujjatlarni to'liq tekshirish",
+      "payment": "2 bosqichda to'lov: $450 + qabuldan keyin $450",
+      "cta": "Hoziroq boshlash →"
+    },
+    "foundation": {
+      "badge": "FOUNDATION",
+      "price": "$700",
+      "desc": "Tayyorlov kursi",
+      "feature1": "Universitet tanlash",
+      "feature2": "4 tagacha universitetga hujjat topshirish",
+      "feature3": "To'liq viza yordami",
+      "feature4": "CV va xat namunalari",
+      "feature5": "Hujjatlarni tekshirish",
+      "payment": "$350 + xatdan keyin $350",
+      "cta": "Rejani tanlash"
+    },
+    "note": "Application fee tarif narxiga kirmaydi va alohida to'lanadi"
+  },
+  "faq": {
+    "title": "Tez-tez beriladigan savollar"
+  },
+  "footer": {
+    "cta": "Savollar qoldimi?",
+    "ctaDesc": "Har bir holat individual — va men aynan sizning holingizda yordam beraman.",
+    "ctaButton": "Shaxsiy konsultatsiyaga yoziling (30-40 daqiqa).",
+    "ctaPrice": "Narxi: 300,000 so'm",
+    "ctaInfo": "To'lovdan keyin men bilan bevosita bog'lanish uchun havola olasiz va barcha savollarni to'g'ridan-to'g'ri berishingiz mumkin.",
+    "ctaAction": "Bugun Italiyada o'qishga birinchi qadamni qo'ying!"
+  }
+}
